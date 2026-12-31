@@ -1,0 +1,4 @@
+Ashley Hall
+ahall@database.com
+6 years of experience in database administration.
+Skills: SQL, PostgreSQL, MongoDB, Redis

@@ -1,0 +1,4 @@
+Maria Garcia
+maria.g@webdev.com
+3 years of experience in full stack development.
+Skills: JavaScript, Node.js, React, MongoDB

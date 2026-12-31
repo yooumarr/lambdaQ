@@ -1,0 +1,4 @@
+James Taylor
+jtaylor@ml-lab.edu
+8 years experience in artificial intelligence.
+Expertise: Machine Learning, Deep Learning, Python, C++

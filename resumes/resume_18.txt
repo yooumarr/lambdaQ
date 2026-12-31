@@ -1,0 +1,4 @@
+Matthew Walker
+mwalker@ai-startup.io
+1 year experience in computer vision.
+Technologies: Python, Deep Learning, C++, Linux

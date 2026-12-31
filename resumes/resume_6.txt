@@ -1,0 +1,4 @@
+Emily Davis
+emily.davis@corp.com
+Experience: 4 years building web applications.
+Technologies: TypeScript, Angular, Azure, SQL

@@ -1,0 +1,4 @@
+Joshua Allen
+jallen@devops.net
+5+ years experience in site reliability engineering.
+Expertise: AWS, Docker, Kubernetes, Python, Bash

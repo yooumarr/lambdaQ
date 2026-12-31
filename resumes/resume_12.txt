@@ -1,0 +1,4 @@
+Jennifer Lee
+jlee@data-science.org
+5 years experience in data engineering.
+Stack: Python, SQL, AWS, Docker

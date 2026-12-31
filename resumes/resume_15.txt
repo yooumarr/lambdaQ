@@ -1,0 +1,4 @@
+Christopher Harris
+charris@backend.com
+7 years experience in distributed systems.
+Expertise: Go, Rust, Redis, Kubernetes

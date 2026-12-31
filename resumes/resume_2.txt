@@ -1,0 +1,3 @@
+Contact: Jane Smith | jane.smith@work.net
+Experience: Over 7 years in data science.
+Technologies: Python, Machine Learning, NLP, PostgreSQL

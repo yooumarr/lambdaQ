@@ -1,0 +1,4 @@
+William Brown
+will.brown@enterprise.com
+12 years of experience in enterprise architecture.
+Technologies: Java, C#, SQL, Azure, Kubernetes

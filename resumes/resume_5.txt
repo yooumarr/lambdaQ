@@ -1,0 +1,4 @@
+David Kim
+Email: david.kim@startup.com
+2 yrs experience in backend engineering.
+Skills: Go, Rust, MongoDB, Redis

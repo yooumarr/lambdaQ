@@ -1,0 +1,5 @@
+John Doe
+john.doe@email.com
+
+5 years of experience in software development.
+Skills: Python, Java, SQL, AWS

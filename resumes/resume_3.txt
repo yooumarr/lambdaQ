@@ -1,0 +1,5 @@
+RESUME
+Michael Chen
+m.chen88@domain.org
+Worked for 3 years as a frontend developer.
+Stack: JavaScript, React, Node.js, Git

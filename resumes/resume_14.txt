@@ -1,0 +1,4 @@
+Amanda White
+awhite@frontend.io
+2 years of experience building user interfaces.
+Technologies: JavaScript, React, TypeScript, Git

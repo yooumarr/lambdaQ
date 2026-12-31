@@ -1,0 +1,4 @@
+Daniel Lewis
+dlewis@security.com
+9 years experience in cybersecurity.
+Stack: Python, Linux, Bash, SQL

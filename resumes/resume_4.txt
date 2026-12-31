@@ -1,0 +1,4 @@
+Sarah Johnson
+sarah.j@tech.io
+10+ years of experience leading engineering teams.
+Expertise: C++, Linux, Docker, Kubernetes

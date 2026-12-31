@@ -1,0 +1,21 @@
+id,file,name,email,years,skills
+1,resumes/resume_1.txt,John Doe,john.doe@email.com,5,python;java;sql;aws
+2,resumes/resume_2.txt,Jane Smith,jane.smith@work.net,7,python;machine learning;nlp;postgresql
+3,resumes/resume_3.txt,Michael Chen,m.chen88@domain.org,3,javascript;react;node.js;git
+4,resumes/resume_4.txt,Sarah Johnson,sarah.j@tech.io,10,c++;linux;docker;kubernetes
+5,resumes/resume_5.txt,David Kim,david.kim@startup.com,2,go;rust;mongodb;redis
+6,resumes/resume_6.txt,Emily Davis,emily.davis@corp.com,4,typescript;angular;azure;sql
+7,resumes/resume_7.txt,Robert Wilson,rwilson@netmail.com,6,aws;gcp;docker;bash;python
+8,resumes/resume_8.txt,Lisa Anderson,lisa.anderson@dev.co,1,python;django;git;linux
+9,resumes/resume_9.txt,James Taylor,jtaylor@ml-lab.edu,8,machine learning;deep learning;python;c++
+10,resumes/resume_10.txt,Maria Garcia,maria.g@webdev.com,3,javascript;node.js;react;mongodb
+11,resumes/resume_11.txt,William Brown,will.brown@enterprise.com,12,java;c#;sql;azure;kubernetes
+12,resumes/resume_12.txt,Jennifer Lee,jlee@data-science.org,5,python;sql;aws;docker
+13,resumes/resume_13.txt,Thomas Martinez,t.martinez@cloud.net,4,gcp;linux;bash;python
+14,resumes/resume_14.txt,Amanda White,awhite@frontend.io,2,javascript;react;typescript;git
+15,resumes/resume_15.txt,Christopher Harris,charris@backend.com,7,go;rust;redis;kubernetes
+16,resumes/resume_16.txt,Jessica Clark,jclark@mobile.dev,3,java;c++;python;git
+17,resumes/resume_17.txt,Daniel Lewis,dlewis@security.com,9,python;linux;bash;sql
+18,resumes/resume_18.txt,Matthew Walker,mwalker@ai-startup.io,1,python;deep learning;c++;linux
+19,resumes/resume_19.txt,Ashley Hall,ahall@database.com,6,sql;postgresql;mongodb;redis
+20,resumes/resume_20.txt,Joshua Allen,jallen@devops.net,5,aws;docker;kubernetes;python;bash

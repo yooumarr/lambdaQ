@@ -1,0 +1,4 @@
+Robert Wilson
+rwilson@netmail.com
+6 years of experience in DevOps.
+Skills: AWS, GCP, Docker, Bash, Python

@@ -1,0 +1,4 @@
+Name: Lisa Anderson
+lisa.anderson@dev.co
+1 year of experience as a junior developer.
+Stack: Python, Django, Git, Linux
